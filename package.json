@@ -1,5 +1,8 @@
 {
   "devDependencies": {
     "vite": "^7.2.2"
+  },
+  "scripts": {
+    "preinstall": "node preinstall.js"
   }
 }
